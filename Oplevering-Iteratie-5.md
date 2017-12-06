@@ -8,7 +8,7 @@ Opdrachtgever:
 
 Uitvoerders: 
 - Glenn Ligthart: g.ligthart1990@gmail.com
-- Erhun Yilman : erhunakbas@perronwei.nl
+- Erhun Yilman : erhun@perronwei.nl
 
 Start- en einddatum iteratie: 1 november 2017 t/m 14 november 2017
 
