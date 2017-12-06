@@ -4,7 +4,7 @@ Project: uFlyProject
 
 Opdrachtgever: 
 - Ando Brouwer  
-- Andp@frames.nl
+- Ando@frames.nl
 
 Uitvoerders: 
 - Glenn Ligthart: g.ligthart1990@gmail.com
