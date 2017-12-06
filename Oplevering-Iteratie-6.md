@@ -1,4 +1,4 @@
-Oplevering Iteratie 5
+Oplevering Iteratie 6
 
 Project: uFlyProject
 Opdrachtgever: 
@@ -46,5 +46,7 @@ Bugs opgelost (zie github issues)
 - https://github.com/15A1-A2/uFLyProject/issues/4
 
 Known issues (bugs die wel bekend, maar nog niet opgelost zijn)
-
 - Usernames konden niet leeg zijn. Username moest het zelfde worden als het e-mail waar mee de gebruiker is uitgenodigd.
+
+- Bug in verification gedeelte van invite_system
+https://github.com/15A1-A2/uFLyProject/issues/4
