@@ -10,7 +10,7 @@ Uitvoerders:
 - Glenn Ligthart: g.ligthart1990@gmail.com
 - Erhun Yilman : erhun@perronwei.nl
 
-**Start- en einddatum iteratie: 30 november 2017 t/m 13 december 2017**
+Start- en einddatum iteratie: 30 november 2017 t/m 13 december 2017
 
 - Kosten voor deze iteratie: N.V.T.
 - Versiebeheer: https://github.com/15A1-A2/uFLyProject
@@ -44,16 +44,16 @@ Beheerder kan rechten verlenen via rechten namen
 Beheerder kan domeinen toevoegen
 - Beheerder kan domeinen toevoegen doormiddel van input veld.
 
-Niet gerealiseerde features
+**Niet gerealiseerde features**
 - Gebruiker kan kiezen uit aantal domeinen 
 
 
-Bugs opgelost (zie github issues)
+**Bugs opgelost (zie github issues)**
 Gebruiker krijgt map op server na verificatie
 - Bestand bleef in temp_map staan.
 - Bestand wordt nu wel geupload naar de map uploads.
 
-Known issues (bugs die wel bekend, maar nog niet opgelost zijn)
+**Known issues (bugs die wel bekend, maar nog niet opgelost zijn)**
 Gebruiker krijgt map op server na verificatie
 - Redirect werkt niet. Header (html) conflict.
 - Feedback messages ipv echo’s.
