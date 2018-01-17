@@ -10,7 +10,7 @@ Uitvoerders:
 - Glenn Ligthart: g.ligthart1990@gmail.com
 - Erhun Yilman : erhun@perronwei.nl
 
-Start- en einddatum iteratie: 14 november 2017 t/m 29 november 2017
+Start- en einddatum iteratie: 30 november 2017 t/m 13 december 2017
 
 - Kosten voor deze iteratie: N.V.T.
 - Versiebeheer: https://github.com/15A1-A2/uFLyProject
@@ -18,7 +18,7 @@ Start- en einddatum iteratie: 14 november 2017 t/m 29 november 2017
 - Iteratielog: https://trello.com/b/1gR61Ny4/uflyproject
 - Github:	https://github.com/15A1-A2
 - Testomgeving: ufly.perronwei.nl 
-- Version: 0.5.3 pre-release
+- Version: 0.7.0 pre-release
 
 Gemaakte afspraken/bijzonderheden:           	
 - Administrator kan invites sturen naar nieuwe klanten
@@ -26,28 +26,26 @@ Gemaakte afspraken/bijzonderheden:
 
 Gerealiseerde features
 
-2.4 Gebruiker kan mappen aanmaken
-- Map aanmaken in CWD	
-- Dit lukt lokaal, maar alleen op het moment dat de page wordt gerefreshed
+2.4 Gebruiker kan bestanden uploaden.
+- Bestand kan gekozen worden (doc, docx, pdf en txt)
+- Submit button aangemaakt
 
 
-6.0 Administrator kan invites sturen naar nieuwe klanten
-- Edit profile, email invoeren van een nieuwe klant en versturen
-- Succes melding
-- klant ontvangt een uitnodigingsmail
-- klant kan wachtwoord aanmaken en herhalen
-- Activiation succesfully
-- klant kan nu inloggen met emailadres en wachtwoord
+Een lijst met gebruikers worden weergegeven in datatables
+- Je kan door een lijst heen scrollen met gebruikers doormiddel van nummering 
+- Onderaan het scherm.
+- Gebruiker kan de lijst sorteren.
+- Gebruiker kan de lijst filteren.
 
+4.0 Beheerder kan rechten verlenen.
+- Beheer kan erchten verlenden zo als admin, moderator en standaard gebruiker(geen rechten)
 
 Niet gerealiseerde features
-- Mappen aanmaken op de server, alleen lokaal met refresh
+Gebruiker kan bestanden uploaden
+- Bestand blijft in de tmp_name map staan. Waardoor die niet wordt geupload.
 
 Bugs opgelost (zie github issues)
-- https://github.com/15A1-A2/uFLyProject/issues/4
+- N.V.T
 
 Known issues (bugs die wel bekend, maar nog niet opgelost zijn)
-- Usernames konden niet leeg zijn. Username moest het zelfde worden als het e-mail waar mee de gebruiker is uitgenodigd.
-
-- Bug in verification gedeelte van invite_system
-https://github.com/15A1-A2/uFLyProject/issues/4
+- N.V.T
