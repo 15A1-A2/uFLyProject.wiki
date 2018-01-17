@@ -10,13 +10,13 @@ Uitvoerders:
 - Glenn Ligthart: g.ligthart1990@gmail.com
 - Erhun Yilman : erhun@perronwei.nl
 
-Start- en einddatum iteratie: 30 november 2017 t/m 13 december 2017
+**Start- en einddatum iteratie: 30 november 2017 t/m 13 december 2017**
 
 - Kosten voor deze iteratie: N.V.T.
 - Versiebeheer: https://github.com/15A1-A2/uFLyProject
 - Bugs: https://github.com/15A1-A2/uFLyProject/issues
 - Iteratielog: https://trello.com/b/1gR61Ny4/uflyproject
-- Github:	https://github.com/15A1-A2
+- Github: https://github.com/15A1-A2
 - Testomgeving: ufly.perronwei.nl 
 - Version: 0.8.2 pre-release
 
@@ -26,7 +26,7 @@ Gemaakte afspraken/bijzonderheden:
 - Beheerder kan rechten verlenen via rechten namen	
 - Beheerder kan domeinen toevoegen
 
-Gerealiseerde features
+**Gerealiseerde features**
 
 Gebruiker krijgt map op server na verificatie
 - Folder map toegankelijk
