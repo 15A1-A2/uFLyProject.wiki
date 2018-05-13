@@ -10,7 +10,7 @@ Uitvoerders:
 - Glenn Ligthart: g.ligthart1990@gmail.com
 - Erhun Yilman : erhun@perronwei.nl
 
-Start- en einddatum iteratie: 30 november 2017 t/m 13 december 2017
+Start- en einddatum iteratie: 30 november 2017 t/m 17 januari 2018
 
 - Kosten voor deze iteratie: N.V.T.
 - Versiebeheer: https://github.com/15A1-A2/uFLyProject
